@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GraTech AI</title>
+  <link rel="stylesheet" href="popup. css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🤖 GraTech AI</h1>
+      <select id="model-select">
+        <option value="gpt-4.1">GPT-4.1</option>
+        <option value="gpt-4o">GPT-4o</option>
+        <option value="claude-sonnet">Claude Sonnet</option>
+        <option value="claude-opus">Claude Opus</option>
+        <option value="deepseek-r1">DeepSeek R1</option>
+        <option value="llama-4">Llama 4</option>
+      </select>
+    </header>
+    
+    <div id="chat-container">
+      <div id="messages"></div>
+    </div>
+    
+    <div class="input-area">
+      <textarea id="user-input" placeholder="اكتب رسالتك هنا..." rows="2"></textarea>
+      <button id="send-btn">إرسال</button>
+    </div>
+    
+    <footer>
+      <a href="#" id="settings-link">⚙️ الإعدادات</a>
+      <span>ai.gratech.sa</span>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

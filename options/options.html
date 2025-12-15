@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>إعدادات GraTech AI</title>
+  <link rel="stylesheet" href="options. css">
+</head>
+<body>
+  <div class="container">
+    <h1>⚙️ إعدادات GraTech AI</h1>
+    
+    <div class="setting-group">
+      <label for="api-key">🔑 API Key</label>
+      <input type="password" id="api-key" placeholder="أدخل مفتاح API">
+      <small>احصل على المفتاح من <a href="https://ai.gratech.sa" target="_blank">ai.gratech.sa</a></small>
+    </div>
+    
+    <div class="setting-group">
+      <label for="default-model">🤖 النموذج الافتراضي</label>
+      <select id="default-model">
+        <option value="gpt-4.1">GPT-4.1</option>
+        <option value="gpt-4o">GPT-4o</option>
+        <option value="claude-sonnet">Claude Sonnet</option>
+        <option value="claude-opus">Claude Opus</option>
+        <option value="deepseek-r1">DeepSeek R1</option>
+        <option value="llama-4">Llama 4</option>
+      </select>
+    </div>
+    
+    <button id="save-btn">💾 حفظ الإعدادات</button>
+    <div id="status"></div>
+  </div>
+  <script src="options. js"></script>
+</body>
+</html>
